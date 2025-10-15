@@ -1,0 +1,41 @@
+{
+  "routeAssets": {
+    "main": {
+      "chunkIds": [
+        "builder-runtime",
+        "lib-react",
+        "lib-polyfill",
+        "lib-router",
+        "vendors-node_modules_pnpm_edenx_plugin-devtools_1_68_17_az7qyoyyvlz2337qikqga324eq_node_modul-eb61b9",
+        "main"
+      ],
+      "assets": [
+        "/static/js/builder-runtime.js",
+        "/static/js/lib-react.js",
+        "/static/js/lib-polyfill.js",
+        "/static/js/lib-router.js",
+        "/static/js/vendors-node_modules_pnpm_edenx_plugin-devtools_1_68_17_az7qyoyyvlz2337qikqga324eq_node_modul-eb61b9.js",
+        "/static/js/main.js"
+      ],
+      "referenceCssAssets": []
+    },
+    "page": {
+      "chunkIds": [
+        "lib-semi",
+        "vendors-node_modules_pnpm_dnd-kit_sortable_7_0_2_sap4j2qu67iwvzyqmtgubjbyee_node_modules_dnd--9a78a1",
+        "page"
+      ],
+      "assets": [
+        "/static/css/async/lib-semi.css",
+        "/static/js/async/lib-semi.js",
+        "/static/js/async/vendors-node_modules_pnpm_dnd-kit_sortable_7_0_2_sap4j2qu67iwvzyqmtgubjbyee_node_modules_dnd--9a78a1.js",
+        "/static/css/async/page.css",
+        "/static/js/async/page.js"
+      ],
+      "referenceCssAssets": [
+        "/static/css/async/lib-semi.css",
+        "/static/css/async/page.css"
+      ]
+    }
+  }
+}

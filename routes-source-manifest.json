@@ -1,0 +1,23 @@
+{
+  "route2Sources": {
+    "main": [
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/edenx.runtime.ts",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/routes/layout.tsx",
+      "data:text/javascript,import \"core-js\";",
+      "data:text/javascript,window.__assetPrefix__ = '';"
+    ],
+    "page": [
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/comp/LeftNav.tsx",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/comp/TravelAsk.tsx",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/comp/TravelDetail.tsx",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/comp/TravelTimeLine.tsx",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/data/city.ts",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/internal.ts",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/model/context.ts",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/model/store.ts",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/model/traveldetailModel.ts",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/routes/index.css",
+      "/Users/bytedance/Project/Github/ai-agent/ai-travel-agent-web/src/routes/page.tsx"
+    ]
+  }
+}
